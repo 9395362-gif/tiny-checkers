@@ -1,8 +1,8 @@
 # Tiny Checkers Engine
 
-[![make.fun](https://make.fun/badge/competition/tiny-checkers-01-run-20261201)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
-[![make.fun entry](https://make.fun/badge/entry/tiny-checkers-01-run-20261201)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
-[![make.fun leaderboard](https://make.fun/badge/leaderboard/tiny-checkers-01-run-20261201)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/9395362-gif/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/9395362-gif/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A strong checkers (8x8 English draughts) engine in at most 4,096 bytes of
 Python, for the make.fun competition "The strongest checkers engine in 4 KB
